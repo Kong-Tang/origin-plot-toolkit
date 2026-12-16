@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+.env*
+*.log
+*.db
+*.sqlite*
+node_modules/
+output/
+.DS_Store
+Origin_Output/
+spectrum_full.csv
+*.opju
+NO2_NO3_*
